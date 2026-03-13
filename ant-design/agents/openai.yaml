@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ant Design"
+  short_description: "Decision guide plus bundled references for antd, Pro, and X."
+  default_prompt: "Use $ant-design to choose Ant Design components, theming, and implementation direction for this React app."
+
+policy:
+  allow_implicit_invocation: true
