@@ -21,8 +21,8 @@ description: Decision guide for antd 6.x, Ant Design Pro 5/ProComponents, and An
 ### Mandatory rules
 
 - Map component names to official route slugs (lowercase kebab-case, e.g. `TreeSelect -> tree-select`, `Button -> button`), then request docs in this order (CN first, EN fallback):
-  1. `https://ant.design/components/{slug}-cn`
-  2. `https://ant.design/components/{slug}`
+  1. `https://ant.design/components/{slug}-cn.md`
+  2. `https://ant.design/components/{slug}.md`
 - Use only documented antd/Pro/X APIs.
 - Do not invent props/events/component names.
 - Do not rely on internal DOM or `.ant-*` selectors.
@@ -42,9 +42,9 @@ description: Decision guide for antd 6.x, Ant Design Pro 5/ProComponents, and An
 
 | Reference | When to use |
 | --- | --- |
-| `references/llms.txt` | Quick component index and official doc links; use first to find the right component page |
-| `references/llms-full.txt` | Props, examples, tokens, migration notes, Pro and X coverage; search inside it, avoid loading the whole file |
-| `references/components-semantic.md` | Semantic slot names for `classNames`/`styles` customization; do not turn into `.ant-*` coupling |
+| `references/llms.txt` | Quick component index with EN/CN doc links and per-component semantic page links; use first to find the right page |
+| `references/llms-full.txt` | Full API docs for 73 components — props, examples, tokens, migration notes; search inside it, avoid loading the whole file |
+| `references/components-semantic.md` | Bundled offline semantic slot names (70 components) for `classNames`/`styles` customization; do not turn into `.ant-*` coupling. For per-component online semantic docs, use the Semantic links in `llms.txt` |
 | `references/design-resources.md` | Figma, Sketch, XD kits and broader design materials |
 
 ### 3) Decide

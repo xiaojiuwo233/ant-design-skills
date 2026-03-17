@@ -1,8 +1,8 @@
 # Ant Design Component Semantic Descriptions
 
-This document contains semantic descriptions for all components in the Ant Design component library.
+This document contains bundled offline semantic descriptions for Ant Design components. For per-component online semantic docs, see the Semantic sections in `llms.txt`.
 
-> 65 components with semantic descriptions in total
+> 70 components with semantic descriptions in this file (official library has 73 components total; not all have semantic docs)
 
 ## Usage
 
@@ -31,6 +31,19 @@ Each component's semantic description covers the elements in its DOM structure, 
 - `item`: Link item element. Contains padding, text color, hover state, and transition animation.
 - `itemTitle`: Title text element. Contains font styles, color transitions, text decoration, and transition effects.
 - `indicator`: Indicator element. Contains width, height, background color, position change, and transition animation.
+
+### autoComplete
+
+- `root`: Root element. Contains relative positioning, inline-flex layout, cursor styles, transitions, border, and other base selector container styles.
+- `prefix`: Prefix element. Contains layout and styling for prefix content.
+- `input`: Input element. Contains search input styling, cursor control, font inheritance, and other search-related styles.
+- `content`: Multiple selection container. Contains layout, spacing, and wrapping styles for selected items.
+- `clear`: Clear button element. Contains layout, styling, and interactive effects for the clear button.
+- `placeholder`: Placeholder element. Contains font styles and colors for placeholder text.
+- `popup`:
+  - `root`: Popup element. Contains popup layer positioning, z-index, background, border, box-shadow, and other popup container styles.
+  - `list`: Popup list element. Contains option list layout, scrolling, max-height, and other list container styles.
+  - `listItem`: Popup item element. Contains option item padding, hover effects, selected states, disabled states, and other option interactive styles.
 
 ### badge
 
@@ -74,6 +87,23 @@ Each component's semantic description covers the elements in its DOM structure, 
 - `avatar`: Meta avatar.
 - `title`: Meta title.
 - `description`: Meta description.
+
+### cascader
+
+- `root`: Root element. Contains relative positioning, inline-flex layout, cursor styles, transitions, border, and other base selector container styles.
+- `prefix`: Prefix element. Contains layout and styling for prefix content.
+- `suffix`: Suffix element. Contains layout and styling for suffix content such as the clear button and arrow icon.
+- `input`: Input element. Contains search input styling, cursor control, font inheritance, and other search-related styles.
+- `content`: Multiple selection container. Contains layout, spacing, and wrapping styles for selected items.
+- `clear`: Clear button element. Contains layout, styling, and interactive effects for the clear button.
+- `item`: Multiple selection item element. Contains border, background, padding, and margin styles.
+- `itemContent`: Multiple selection item content area. Contains text ellipsis styles.
+- `itemRemove`: Multiple selection item remove button. Contains font-related styles.
+- `placeholder`: Placeholder element. Contains font styles and colors for placeholder text.
+- `popup`:
+  - `root`: Popup element. Contains popup layer positioning, z-index, background, border, box-shadow, and other popup container styles.
+  - `list`: Popup list element. Contains option list layout, scrolling, max-height, and other list container styles.
+  - `listItem`: Popup item element. Contains option item padding, hover effects, selected states, disabled states, and other option interactive styles.
 
 ### checkbox
 
@@ -350,6 +380,23 @@ Each component's semantic description covers the elements in its DOM structure, 
 - `icon`: Icon element. Sets icon size, color, and spacing from text.
 - `label`: Label content element. Sets min-height, line height, padding, text ellipsis, and content layout styles.
 
+### select
+
+- `root`: Root element. Contains relative positioning, inline-flex layout, cursor styles, transitions, border, and other base selector container styles.
+- `prefix`: Prefix element. Contains layout and styling for prefix content.
+- `suffix`: Suffix element. Contains layout and styling for suffix content such as the clear button and arrow icon.
+- `input`: Input element. Contains search input styling, cursor control, font inheritance, and other search-related styles.
+- `content`: Content element. Contains layout, spacing, and wrapping styles for selected items.
+- `clear`: Clear button element. Contains layout, styling, and interactive effects for the clear button.
+- `item`: Multiple selection item element. Contains border, background, padding, and margin styles.
+- `itemContent`: Multiple selection item content area. Contains text ellipsis styles.
+- `itemRemove`: Multiple selection item remove button. Contains font-related styles.
+- `placeholder`: Placeholder element. Contains font styles and colors for placeholder text.
+- `popup`:
+  - `root`: Popup element. Contains popup layer positioning, z-index, background, border, box-shadow, and other popup container styles.
+  - `list`: Popup list element. Contains option list layout, scrolling, max-height, and other list container styles.
+  - `listItem`: Popup item element. Contains option item padding, hover effects, selected states, disabled states, and other option interactive styles.
+
 ### skeleton
 
 - `root`: Root element. Contains table display, width, animation, border radius, and other base styles for the skeleton container.
@@ -479,6 +526,18 @@ Each component's semantic description covers the elements in its DOM structure, 
 - `textarea`: Textarea element. Sets font, line height, padding, color, background, border, text input, and multi-line text display styles.
 - `count`: Character count element. Sets position, font, color, and value statistics styles for the character count display.
 
+### timePicker
+
+- `root`: Root element. Contains relative positioning, inline-flex layout, padding, border radius, and transition animation for the time picker container.
+- `prefix`: Prefix element. Contains flex layout and margin styles for prefix content.
+- `input`: Input element. Contains relative positioning, width, color, font, line height, and interactive transition effects.
+- `suffix`: Suffix element. Contains flex layout, color, line height, pointer events, and transition styles.
+- `popup`:
+  - `container`: Panel container element. Sets background color, padding, border radius, shadow, border, and content display styles.
+  - `content`: Content element. Contains the time table with width, border, and cell styling.
+  - `item`: Time cell element. Contains size, background, border radius, hover state, and selected state styling.
+  - `footer`: Footer element. Contains confirm/cancel buttons and shortcut selection with layout styles.
+
 ### timeline
 
 - `root`: Root element. Sets list style reset, vertical layout, dot icons, outline styles, alternating layout, and other base container styles for the timeline.
@@ -542,6 +601,22 @@ Each component's semantic description covers the elements in its DOM structure, 
 - `item`: Item element. Sets base styles, drag state, role attributes, indent, switcher, and content wrapper structure for tree nodes.
 - `itemTitle`: Title element. Sets display styles and text content for tree node title text.
 - `itemIcon`: Icon element. Sets styles, size, and state display for tree node icons.
+
+### treeSelect
+
+- `root`: Root element. Contains tree selector base styles, border, and border radius container styles.
+- `prefix`: Prefix element. Contains layout and styles for prefix content.
+- `input`: Input element. Contains text input, search, selected value display, and other core input interaction styles.
+- `suffix`: Suffix element. Contains suffix content, clear button, dropdown arrow, and other suffix area styles.
+- `content`: Multiple selection container. Contains layout, spacing, and wrapping styles for selected items.
+- `item`: Multiple selection item element. Contains border, background, padding, and margin styles.
+- `itemContent`: Multiple selection item content area. Contains text ellipsis styles.
+- `itemRemove`: Multiple selection item remove button. Contains font-related styles.
+- `placeholder`: Placeholder element. Contains font styles and colors for placeholder text.
+- `popup`:
+  - `root`: Popup element. Contains dropdown tree selection panel positioning, z-index, background, border, shadow, and other popup layer styles.
+  - `item`: Popup item element. Contains tree node option styles, hover state, selected state, and other interaction states.
+  - `itemTitle`: Popup title element. Contains tree node title text display styles.
 
 ### upload
 
